@@ -1,0 +1,63 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecturer Dashboard | Smart Internship</title>
+    <link rel="stylesheet" href="{% static 'accounts/style.css' %}">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="topbar-brand">Smart Internship</div>
+
+    <nav class="topbar-links">
+        <a href="{% url 'dashboard' %}">Dashboard</a>
+        <a href="{% url 'logout' %}">Logout</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="page-heading">
+        <span class="role-label">LECTURER PORTAL</span>
+        <h1>Welcome to the Lecturer Portal</h1>
+        <p>Manage and review internship-related activities.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Lecturer Dashboard</h2>
+
+        <p style="color: #64748b; margin-bottom: 20px;">
+            You have permission to review internship requests.
+            This dashboard is available to authorized lecturers.
+        </p>
+
+        <div class="info-item">
+            <span class="info-label">Portal Access</span>
+            <span class="info-value">Lecturer Access Authorized</span>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Quick Actions</h2>
+
+        <a href="{% url 'dashboard' %}" class="secondary-button">
+            Back to Dashboard
+        </a>
+
+        <a href="{% url 'logout' %}" class="action-button">
+            Logout
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    Smart Internship Management System
+</footer>
+
+</body>
+</html>

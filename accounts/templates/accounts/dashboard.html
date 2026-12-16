@@ -1,0 +1,76 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | Smart Internship</title>
+    <link rel="stylesheet" href="{% static 'accounts/style.css' %}">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="topbar-brand">Smart Internship</div>
+
+    <nav class="topbar-links">
+        <a href="{% url 'dashboard' %}">Dashboard</a>
+        <a href="{% url 'logout' %}">Logout</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="page-heading">
+        <span class="role-label">STUDENT PORTAL</span>
+        <h1>Welcome, {{ user.username }}!</h1>
+        <p>Welcome to your Smart Internship Management System.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Student Information</h2>
+
+        <div class="profile-grid">
+
+            <div class="info-item">
+                <span class="info-label">Username</span>
+                <span class="info-value">{{ user.username }}</span>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">Email Address</span>
+                <span class="info-value">{{ user.email|default:"Not provided" }}</span>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">Student ID</span>
+                <span class="info-value">{{ user.student_id|default:"Not provided" }}</span>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">Faculty</span>
+                <span class="info-value">{{ user.faculty|default:"Not provided" }}</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Account</h2>
+        <p style="color: #64748b; margin-bottom: 18px;">
+            You are currently signed in to your student account.
+        </p>
+
+        <a href="{% url 'logout' %}" class="action-button">
+            Logout
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    Smart Internship Management System
+</footer>
+
+</body>
+</html>

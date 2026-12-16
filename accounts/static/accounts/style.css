@@ -1,0 +1,315 @@
+
+/* =================================
+   SMART INTERNSHIP MANAGEMENT SYSTEM
+   ================================= */
+
+:root {
+    --navy: #0b1f33;
+    --blue: #1f6feb;
+    --blue-hover: #1557c0;
+    --background: #f3f6fa;
+    --white: #ffffff;
+    --text: #243447;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --success-bg: #ecfdf5;
+    --success-text: #047857;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* LOGIN PAGE */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: linear-gradient(135deg, #edf3fc, #f8fafc);
+}
+
+.login-card {
+    background: var(--white);
+    width: 100%;
+    max-width: 430px;
+    padding: 42px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 35px rgba(11, 31, 51, 0.08);
+}
+
+.brand {
+    color: var(--navy);
+    font-size: 24px;
+    font-weight: 750;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.login-card h2 {
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 6px;
+}
+
+.login-form p {
+    margin-bottom: 18px;
+}
+
+.login-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-form input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(31, 111, 235, 0.12);
+}
+
+.login-form ul.errorlist {
+    color: #dc2626;
+    font-size: 13px;
+    margin-bottom: 8px;
+    list-style: none;
+}
+
+.primary-button {
+    display: inline-block;
+    width: 100%;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 7px;
+    background: var(--blue);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.primary-button:hover {
+    background: var(--blue-hover);
+}
+
+.message {
+    padding: 11px 14px;
+    margin-bottom: 18px;
+    border-radius: 7px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 14px;
+}
+
+/* DASHBOARD HEADER */
+
+.topbar {
+    background: var(--navy);
+    color: white;
+    padding: 17px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.topbar-brand {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.topbar-links {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.topbar-links a {
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+.topbar-links a:hover {
+    color: white;
+}
+
+/* DASHBOARD CONTENT */
+
+.container {
+    width: 86%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.page-heading {
+    margin-bottom: 28px;
+}
+
+.page-heading h1 {
+    color: var(--navy);
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.page-heading p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.panel {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 11px;
+    border: 1px solid var(--border);
+    box-shadow: 0 3px 12px rgba(11, 31, 51, 0.035);
+    margin-bottom: 22px;
+}
+
+.panel h2 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.info-item {
+    background: #f8fafc;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    overflow-wrap: anywhere;
+}
+
+.info-label {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.info-value {
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.role-label {
+    display: inline-block;
+    background: #eaf2ff;
+    color: var(--blue);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* ACTIONS */
+
+.action-button {
+    display: inline-block;
+    padding: 10px 17px;
+    background: var(--blue);
+    color: white;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.action-button:hover {
+    background: var(--blue-hover);
+}
+
+.secondary-button {
+    display: inline-block;
+    padding: 10px 17px;
+    background: white;
+    color: var(--navy);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.secondary-button:hover {
+    background: #f1f5f9;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    .login-card {
+        padding: 28px 22px;
+    }
+
+    .topbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .topbar-links {
+        flex-wrap: wrap;
+    }
+
+    .container {
+        width: 90%;
+        margin: 28px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 23px;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+}
